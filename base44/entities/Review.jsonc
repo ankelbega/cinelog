@@ -1,0 +1,49 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "cinema_personality_title": {
+      "type": "string"
+    },
+    "tmdb_id": {
+      "type": "number"
+    },
+    "media_type": {
+      "type": "string",
+      "enum": [
+        "movie",
+        "tv",
+        "anime"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "description": "Media title for reference"
+    },
+    "rating": {
+      "type": "number"
+    },
+    "content": {
+      "type": "string"
+    },
+    "likes_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "user_id",
+    "tmdb_id",
+    "media_type",
+    "content"
+  ]
+}

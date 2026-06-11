@@ -1,0 +1,74 @@
+{
+  "name": "LibraryEntry",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "tmdb_id": {
+      "type": "number"
+    },
+    "media_type": {
+      "type": "string",
+      "enum": [
+        "movie",
+        "tv",
+        "anime"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "poster_path": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "runtime": {
+      "type": "number",
+      "description": "Runtime in minutes"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "watching",
+        "completed",
+        "plan_to_watch",
+        "dropped"
+      ]
+    },
+    "personal_rating": {
+      "type": "number",
+      "description": "Decimal rating 1.0-10.0"
+    },
+    "personal_review": {
+      "type": "string"
+    },
+    "season_progress": {
+      "type": "number"
+    },
+    "episode_progress": {
+      "type": "number"
+    },
+    "tmdb_rating": {
+      "type": "number"
+    },
+    "imdb_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "user_id",
+    "tmdb_id",
+    "media_type",
+    "title",
+    "status"
+  ]
+}

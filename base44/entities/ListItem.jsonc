@@ -1,0 +1,38 @@
+{
+  "name": "ListItem",
+  "type": "object",
+  "properties": {
+    "list_id": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "tmdb_id": {
+      "type": "number"
+    },
+    "media_type": {
+      "type": "string",
+      "enum": [
+        "movie",
+        "tv",
+        "anime"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "poster_path": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "list_id",
+    "tmdb_id",
+    "media_type",
+    "title"
+  ]
+}

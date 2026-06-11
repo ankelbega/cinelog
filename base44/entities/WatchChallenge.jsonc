@@ -1,0 +1,30 @@
+{
+  "name": "WatchChallenge",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "year": {
+      "type": "number"
+    },
+    "goal": {
+      "type": "number",
+      "description": "Total titles to watch"
+    },
+    "goal_movies": {
+      "type": "number"
+    },
+    "goal_series": {
+      "type": "number"
+    },
+    "goal_anime": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "user_id",
+    "year",
+    "goal"
+  ]
+}

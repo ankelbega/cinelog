@@ -1,0 +1,69 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "Reference to the base44 user ID"
+    },
+    "username": {
+      "type": "string",
+      "description": "Public username"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Short bio"
+    },
+    "avatar_url": {
+      "type": "string",
+      "description": "Avatar image URL"
+    },
+    "theme": {
+      "type": "string",
+      "enum": [
+        "dark",
+        "light"
+      ],
+      "default": "dark"
+    },
+    "following": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of user_ids this user follows"
+    },
+    "spoiler_free_mode": {
+      "type": "boolean",
+      "default": false
+    },
+    "cinema_personality": {
+      "type": "object",
+      "description": "Generated cinema personality",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "traits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "library_size_at_generation": {
+          "type": "number"
+        }
+      }
+    }
+  },
+  "required": [
+    "user_id",
+    "username"
+  ]
+}

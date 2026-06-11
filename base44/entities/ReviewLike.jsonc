@@ -1,0 +1,16 @@
+{
+  "name": "ReviewLike",
+  "type": "object",
+  "properties": {
+    "review_id": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "review_id",
+    "user_id"
+  ]
+}
